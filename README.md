@@ -24,6 +24,8 @@ Pass `-i <us>` to test another interval (default `7500`).
 ## Install / Uninstall
 
 ```sh
+git clone https://github.com/fragilebody/magic-trackpad-hz.git
+cd magic-trackpad-hz
 make install     # installs ~/.local/bin/magic-trackpad-hz + LaunchAgent
 make uninstall
 ```
